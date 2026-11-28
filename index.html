@@ -149,6 +149,14 @@ button.pill:focus-visible{outline:2px solid var(--blush);outline-offset:3px}
 #s6 .lead,#s6 .note{opacity:0;transition:opacity 1.4s 2.4s}
 #s6.on .lead,#s6.on .note{opacity:1}
 .note{font-size:15px;color:var(--blush)}
+.wa{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 26px;border-radius:999px;
+  font:600 16px "Quicksand",sans-serif;color:#fff;text-decoration:none;
+  background:linear-gradient(135deg,var(--rose),var(--violet));box-shadow:0 10px 30px rgba(240,107,180,.45);
+  opacity:0;pointer-events:none;transition:opacity 1.4s 3.6s,transform .4s,box-shadow .4s}
+#s6.on .wa{opacity:1;pointer-events:auto}
+.wa:hover{transform:translateY(-2px);box-shadow:0 14px 40px rgba(240,107,180,.65)}
+.wa:focus-visible{outline:2px solid var(--blush);outline-offset:3px}
+.wa svg{width:20px;height:20px;fill:currentColor}
 
 .lv{position:fixed;left:0;top:0;z-index:9;pointer-events:none;width:18px;height:18px;margin:-9px 0 0 -9px;will-change:transform}
 .lv svg{display:block;width:100%;height:100%;filter:drop-shadow(0 0 6px rgba(255,120,190,.9))}
@@ -302,6 +310,10 @@ button.pill:focus-visible{outline:2px solid var(--blush);outline-offset:3px}
     <h1 aria-label="Heels for my queen"><span>Heels</span> <span style="transition-delay:.2s">for</span> <span style="transition-delay:.4s">my</span> <span style="transition-delay:.6s">queen</span></h1>
     <p class="lead">Your virtual gift: a pair of pink heels, because a sweet, humble woman like you deserves to walk tall.</p>
     <p class="note">I miss you, Darling. Can't wait to see us well and happy again.</p>
+    <a class="wa" href="https://wa.me/254759835832?text=I%20found%20my%20gift%20%F0%9F%92%9C" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+      Reply to him
+    </a>
   </section>
 </main>
 
